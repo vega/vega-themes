@@ -63,7 +63,7 @@
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.32.0",
     "vega": "^6.1.2",
-    "vega-embed": "^7.0.2",
+    "vega-embed": "^8.0.2",
     "vega-lite": "^6.1.0",
     "vite": "^8.0.3"
   },
